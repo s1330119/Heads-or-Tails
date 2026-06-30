@@ -5,6 +5,11 @@
 int main(){
 int i=0;
 int n=0;
+ char str[100];
+ printf("Who are you?\n");
+ printf("> ");
+ scanf("%s",str);
+ printf("Hello, %s!\n",str);
 printf("Tossing a coin...\n");
  srand((unsigned int)time(NULL));
 for(i=0;i<3;i++){
@@ -17,10 +22,10 @@ else printf("Tails\n");
 }
  sleep(1);
 printf("Heads: %d, Tails: %d\n",n,3-n);
- printf("You ");
+ printf("%s ",str);
  if(n>1){
-   printf("won\n");
+   printf("won!\n");
  }
- else printf("lost\n");
+ else printf("lost!\n");
 return 0;
 }
