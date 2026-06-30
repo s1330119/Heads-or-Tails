@@ -17,5 +17,10 @@ else printf("Tails\n");
 }
  sleep(1);
 printf("Heads: %d, Tails: %d\n",n,3-n);
+ printf("You ");
+ if(n>1){
+   printf("won\n");
+ }
+ else printf("lost\n");
 return 0;
 }
