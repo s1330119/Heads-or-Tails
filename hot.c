@@ -5,6 +5,11 @@
 int main(){
 int i=0;
 int n=0;
+ char str[100];
+ printf("Who are you?\n");
+ printf("> ");
+ scanf("%s",str);
+ printf("Hello, %s!\n",str);
 printf("Tossing a coin...\n");
  srand((unsigned int)time(NULL));
 for(i=0;i<3;i++){
